@@ -1,0 +1,13 @@
+{
+  "name": "test-assistant",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "AI 测试助手 — 自动编写、运行、修复测试",
+  "bin": {
+    "test-assistant": "index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "js-yaml": "^4.1.1"
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+.test-assistant/
+.test-assistant-memory.json
+.DS_Store
+*.log
